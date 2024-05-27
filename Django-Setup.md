@@ -66,6 +66,7 @@ The following instructions demonstrates how to setup Django and PostgreSQL.
     ```bash
     source backend/venv/bin/activate
     ```
+    > To exit out of the virtual env, you can run: `deactivate`. HOWEVER - it's recommended to develop in this virtual environment.
 
 6. Install dependencies:
     > NOTE: Ensure you have postgres install before running this, else you will get an error. 
