@@ -1,6 +1,8 @@
 ## Django Setup Instructions
 > NOTE: I am assuming everyone is working on Mac/Linux, im not bothered to check if this works on Windows
 
+Install Python 3, yes - version 3 of python. Figure out how to install it yourself.
+
 ## Table of contents
 - [Installing Postgres](#installing-postgresql)
 - [Setting up Django](#setting-up-django)
