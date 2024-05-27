@@ -82,11 +82,12 @@ The following instructions demonstrates how to setup Django and PostgreSQL.
     ```
 
 ## PostgreSQL Commands
-- Connect to PostgreSQL via terminal: 
-    ```bash
-    psql postgres
-    ```
-- Exit postgres:
-    ```bash
-    \q
-     ```
+Connect to PostgreSQL via terminal: 
+```bash
+psql postgres
+```
+
+Exit postgres:
+```bash
+\q
+```
