@@ -4,6 +4,7 @@
 ## Table of contents
 - [Installing Postgres](#installing-postgresql)
 - [Setting up Django](#setting-up-django)
+- [PostgreSQL commands](#postgresql-commands)
 
 The following instructions demonstrates how to setup Django and PostgreSQL.
 
@@ -19,6 +20,19 @@ The following instructions demonstrates how to setup Django and PostgreSQL.
     ```bash
     brew services start postgresql
     ```
+
+3. Setup PostgreSQL with VSCode (OPTIONAL)
+    1. Search for "PostgreSQL" and install the extension by Chris Kolkman
+    2. Open Command Palette (Cmd+Shift+P)
+    3. Search for "PostgreSQL: Add Connection"
+    4. In the connection setup window fill out the following details (NOTE: They MUST match the details you provide in your .env file that you setup later)
+        - Host
+        - Port (5432 is default PostgreSQL port
+        - Database name
+        - User
+        - Password
+        - SSL you can disable
+    5. Once you save you should be able to navigate to the PostgreSQL icon on the Explorer and you should see the newly create connection
 
 ## Setting up Django
 1. Clone the repository:
@@ -66,3 +80,13 @@ The following instructions demonstrates how to setup Django and PostgreSQL.
     ```bash
     python backend/manage.py runserver
     ```
+
+## PostgreSQL Commands
+- Connect to PostgreSQL via terminal: 
+    ```bash
+    psql postgres
+    ```
+- Exit postgres:
+    ```bash
+    \q
+     ```
