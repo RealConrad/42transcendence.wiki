@@ -37,7 +37,7 @@ The following instructions demonstrates how to setup Django and PostgreSQL.
 ## Setting up Django
 1. Clone the repository:
     ```bash
-    git clone https://github.com/yourusername/42transcendence.git
+    git clone https://github.com/RealConrad/42transcendence.git
     cd 42transcendence
     ```
 
