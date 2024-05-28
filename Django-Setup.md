@@ -126,3 +126,17 @@ Exit postgres:
 ```bash
 \q
 ```
+
+List all users
+```bash
+SELECT username, email FROM auth_user;
+```
+
+Delete a user from your database
+```bash
+DELETE FROM token_blacklist_outstandingtoken WHERE user_id = (SELECT id FROM auth_user WHERE username = 'your_user_name');
+```
+```bash
+DELETE FROM auth_user WHERE username = 'your_user_name';
+
+```
