@@ -33,7 +33,7 @@
 ## Login User
 **URL:** `/api/auth/login/`
 
-**Method:** POST
+**Method:** `POST`
 
 **Description:** Login a user and obtain JWT tokens.
 
@@ -61,7 +61,7 @@
 ## Refresh Token
 **URL:** `/api/auth/token/refresh/`
 
-**Method:** POST
+**Method:** `POST`
 
 **Description:** Refresh JWT tokens.
 
