@@ -115,6 +115,15 @@ class HomeView(View):
         return HttpResponse("Hello, world!")
 ```
 
+### What is a Serializer?
+A serializer in Django REST Framework (DRF) is a component that is responsible for converting complex data types, such as Django models or querysets, into native Python data types that can then be easily rendered into `JSON`. Serializers also handle deserialization, allowing parsed data to be converted back into complex types, after first validating the incoming data.
+
+Components of a Serializer:
+- Fields: Define the data that will be included in the serialization process. These can be simple fields like CharField, EmailField, etc., or complex fields related to model relationships.
+
+
+
+
 
 ## PostgreSQL Commands
 Connect to PostgreSQL via terminal: 
