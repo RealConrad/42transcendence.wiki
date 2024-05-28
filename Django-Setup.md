@@ -6,6 +6,7 @@ Install Python 3, yes - version 3 of python. Figure out how to install it yourse
 ## Table of contents
 - [Installing Postgres](#installing-postgresql)
 - [Setting up Django](#setting-up-django)
+- [Django Concepts](#django-concepts)
 - [PostgreSQL commands](#postgresql-commands)
 
 The following instructions demonstrates how to setup Django and PostgreSQL.
@@ -83,6 +84,37 @@ The following instructions demonstrates how to setup Django and PostgreSQL.
     ```bash
     python backend/manage.py runserver
     ```
+
+## Django Concepts
+### What is a 'view' in Django? 
+A `view` is a component that receives web requests and returns web responses. It encapsulates the logic needed to process a user's request, interact with the database, and return the appropriate response. Views form part of the Model-View-Template (MVT) architecture that Django follows.
+
+### Types of Views:
+Function-Based Views (FBVs): 
+- Function-based views are simple Python functions that take a web request and return a web response
+
+Class-Based Views (CBVs): 
+- Class-based views provide more structure and reusability by organizing view logic within classes. They can be extended and modified using inheritance, making them more flexible
+
+Example of a simple `view` function:
+```python
+from django.http import HttpResponse
+
+def home(request):
+    return HttpResponse("Hello, world!")
+
+```
+
+Example of a simple `view` class:
+```python
+from django.http import HttpResponse
+from django.views import View
+
+class HomeView(View):
+    def get(self, request):
+        return HttpResponse("Hello, world!")
+```
+
 
 ## PostgreSQL Commands
 Connect to PostgreSQL via terminal: 
