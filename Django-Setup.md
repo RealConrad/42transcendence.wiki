@@ -120,9 +120,9 @@ A serializer in Django REST Framework (DRF) is a component that is responsible f
 
 Components of a Serializer:
 - Fields: Define the data that will be included in the serialization process. These can be simple fields like CharField, EmailField, etc., or complex fields related to model relationships.
+- Validation: Ensure that the incoming data meets certain criteria before it is accepted and processed. Custom validation methods can be added for individual fields or for the whole serializer.
 
-
-
+Read more [here](https://www.django-rest-framework.org/api-guide/serializers/)
 
 
 ## PostgreSQL Commands
