@@ -38,12 +38,13 @@ Make use of `channels-redis` for `layers/groups` and make use of `redis` for con
 We need both conenctions as `channel-redis` will handle all group/layer connections for us and each consumer will need an "entry point" or instance of redis to interact with those layers/groups.
 
 
-<img width="790" alt="image" src="https://github.com/user-attachments/assets/1b0f636a-70d6-46ca-8b15-9c03e94d9bf7">
+<img width="916" alt="image" src="https://github.com/user-attachments/assets/c214a6d0-3717-4a6c-858a-ea785634d085">
 
 - Players (or clients): Connect to server via WebSocket.
 - Consumers: Each client connection is handled by a separate MatchmakingConsumer instance.
 - Redis Connections: Each consumer establishes its own connection to the `redis` server to interact with the matchmaking queue.
-- Redis Server: Tempoary database. Accessible by all consumers through redis connection
+- Redis Server: Tempoary database. Accessible by all consumers through `redis` connection.
+- Background service: Responsible for matching players and creating game lobby's. This will also have a connection to the `redis-server`
 
 
 ### What Is Django Channels?
