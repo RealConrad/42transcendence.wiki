@@ -31,7 +31,7 @@ Make use of `channels-redis` for `layers/groups` and make use of `redis` for con
 - What is it? A Django Channels backend that uses `redis` to implement the channel layer.
 - What is the purpose? It allows different consumer instances to communicate via `channels` and `groups`. Django will use this to establishe connections to the `redis docker image` to manage the channel layer communications.
 
-### Redis Client in Consumer (`aioredis.Redis(...)`)
+### Redis Client in Consumer (`redis.Redis(...)`)
 - What is it? Establishes its own connection to `redis` server (same as `channel-redis`). An instance of a `redis client` to interact with `redis`.
 - What is the purpose? Allows the consumer to perform `redis` operations, e.g. manipulating matchmaking queue.
 
