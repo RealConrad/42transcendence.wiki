@@ -56,5 +56,4 @@ It provides send and receive functionality, allowing 1 consumer to send a messag
 
 - **Channels:** An inidivdual "player" that consumers can send messages to and receive messages from.
 - **Groups:** Named collections of channels (so basically a group of "players"). A message sent to a group goes to all channels in that group.
-- **Backends:** The underlying technology that implements the channel layer (e.g., Redis, In-Memory).
 
