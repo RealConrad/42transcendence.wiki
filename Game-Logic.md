@@ -54,7 +54,7 @@ We can do asynchronous consumers (similar to views) that can handle events like 
 A channel layer is a system that allows multiple instances of your application (consumers) to communicate with each other. (e.g. We have multiple players connecting to the backend, each player would be its own instance). It allows us to communicate between different consumers/instances on the server-side. \
 It provides send and receive functionality, allowing 1 consumer to send a message to another. We need this for matchmaking as we need to _**group**_ 2 players together
 
-- **Channels:** Named "mailboxes" that consumers can send messages to and receive messages from.
-- **Groups:** Named collections of channels. A message sent to a group goes to all channels in that group.
+- **Channels:** An inidivdual "player" that consumers can send messages to and receive messages from.
+- **Groups:** Named collections of channels (so basically a group of "players"). A message sent to a group goes to all channels in that group.
 - **Backends:** The underlying technology that implements the channel layer (e.g., Redis, In-Memory).
 
