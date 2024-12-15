@@ -1,6 +1,7 @@
 # Setting up nginx
 ### In order to make the nginx work you have to add the private key in a file _nginx.key_  located at the path: _./nginx/ssl/nginx.key_ 
 ### Insert the following key: 
+```
 -----BEGIN PRIVATE KEY-----
 MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCrnoC0QmLDxN4V
 O3yfnoCCRtHduwXK0fTXo0ElzqfbCiILL87+mKeRC3Os72SDMgG0rvp5fQluACxb
@@ -29,4 +30,4 @@ qXRiyYuhZ2A/INVS3ZEDwUdjfEd9nqLyG7mseck193eeyn0hgj96I7P2pqrGa2Wi
 5TD5tLY45yexXleo221hpqjm7M3/in4ZTHm9f4FmNhtR6fCWlGZZJ9rLGaTVMHUD
 W1N7F3WaJieGW64M+Ou4jGmI
 -----END PRIVATE KEY-----
-
+```
